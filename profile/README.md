@@ -4,58 +4,39 @@
   <img alt="decoCMS" src="https://github.com/user-attachments/assets/d3e36c98-4609-46d3-b39f-7ee1c6d77432">
 </picture>
 
-<h1 align="center">The Visual CMS with Built-in AI Agents</h1>
+<h1 align="center">Operating and evolving digital experiences on autopilot</h1>
 
 <p align="center">
-<strong>AI agent teams that continuously optimize, fix, and evolve e-commerce storefronts.</strong>
+Three software products: Dex, Studio and Chat.
 </p>
 
 <p align="center">
 <a href="https://decocms.com">Website</a> ·
-<a href="https://decocms.com/studio">Studio</a> ·
-<a href="https://docs.decocms.com">Docs</a> ·
-<a href="https://decocms.com/discord">Discord</a>
+<a href="https://decocms.com/en/dex">Dex</a> ·
+  <a href="https://decocms.com/studio">Studio</a> ·
+<a href="https://decocms.com/en/chat">Chat</a> ·
+  <a href="https://docs.decocms.com">Docs</a>
 </p>
 
 ---
 
-## What is deco CMS?
+## What is deco?
 
-deco CMS builds AI agent teams that continuously optimize, fix, and evolve e-commerce storefronts. Powered by deco's own AI platform, these agents autonomously handle everything from SEO content creation and product catalog enrichment to performance monitoring and deployment — orchestrating specialized models and commerce APIs through a single unified layer.
+deco operates and evolves digital experiences on autopilot with three software products:
 
-Think of it as an e-commerce agency operated by AI: always on, infinitely scalable, and getting smarter with every cycle.
-
-- **Monitor & Fix** — Scans your storefront for errors, broken pages, and performance issues. Deploys fixes automatically.
-- **Optimize** — Analyzes product listings, banners, and content. Ships data-driven improvements with measurable conversion lift.
-- **Create** — Generates blog posts, landing pages, and SEO content. Plans, writes, and publishes against real performance data.
-- **Edit** — Visual editor with real-time preview, instant rollback, and Git-backed version control. Edit by talking, not by clicking.
-
-Works with **Shopify, VTEX**, and any headless or custom stack. No migration required.
+- Dex is the digital employee that operates and evolves sites and apps on autopilot.
+- Studio is the open-source control plane for agents' context. Explore the repository: https://github.com/decocms/studio
+- Chat is a multiplayer chat and Slack alternative where teams and agents work together. The team asks, you approve.
 
 ---
 
 ## deco Studio
 
-The open-source control plane behind the agents.
+The open-source control plane for your agents' context.
 
-Studio is where you hire agents, connect tools, organize them into projects, and track every token and dollar. It's the operating system for AI teams — whether you're running commerce agents or building your own.
+Studio is the open-source context layer for AI agents. Create and manage connections and MCPs, then give your agents access wherever they run.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Agents & Connections
-Browse and hire specialized AI agents. Connect 50+ tools — GitHub, Slack, Postgres, Linear, OpenRouter, Sentry, and more — with one-click OAuth. Per-agent cost tracking and attribution.
-
-</td>
-<td width="50%" valign="top">
-
-### Projects & Observability
-Organize agents and connections around goals. Each project gets its own UI shaped by what's inside. Real-time token spend, latency, and error tracking across every connection.
-
-</td>
-</tr>
-</table>
+Connections make external systems available through MCP. Studio provides governed access to tools and data, with authentication, access control, and observability.
 
 ```bash
 # Run locally
@@ -70,23 +51,14 @@ Self-host on your laptop, use our managed cloud at [studio.decocms.com](https://
 
 ## How it works
 
-```
-1. CONNECT — Git, analytics, commerce platforms — agents enter your existing infrastructure
-2. DIAGNOSE — Identify issues and opportunities, quantify impact
-3. ACT — Ship improvements — code deployed, outcomes owned
-4. MEASURE — Attribute changes to conversion, revenue, performance
-5. EVOLVE — Improve guardrails so the next cycle is safer and smarter
-```
-
-Every cycle makes the system better. Guardrails compound. Shipping with agents becomes safer than shipping by hand.
+Connect tools and context in Studio, collaborate with your team and agents in Chat, and let Dex operate and evolve sites and apps on autopilot. The team asks, you approve.
 
 ---
 
-## Why deco CMS?
+## Why deco?
 
-- **No migration required** — Integrates with your existing storefront and platform
-- **Autonomous, not autopilot** — Agents work independently within guardrails you define. Approve, reject, or let them run
-- **Open source** — Core framework is open source. Audit the code, self-host, fork if needed
+- Autopilot with control — Agents work within guardrails you define. Approve, reject, or let them run.
+- Open source — Studio is open source. Inspect the code, self-host, or fork it.
 - **Observable** — Centralized traces, costs, errors, and latency. Every tool call tracked
 - **Composable** — Swap models, swap tools, build your own agents. Built on the [Model Context Protocol](https://modelcontextprotocol.io)
 
@@ -101,10 +73,7 @@ Founded by Guilherme Rodrigues (CEO) and Rafael Crespo (CMO), both ex-VTEX — t
 ## Quick Start
 
 ```bash
-# Get a free diagnostic for your storefront
-# → decocms.com
-
-# Or run Studio locally
+# Run Studio locally
 bunx decocms
 ```
 
@@ -115,9 +84,10 @@ bunx decocms
 | | |
 |---|---|
 | **Documentation** | [docs.decocms.com](https://docs.decocms.com) |
-| **Community** | [Discord](https://decocms.com/discord) |
 | **Website** | [decocms.com](https://decocms.com) |
 | **Studio** | [decocms.com/studio](https://decocms.com/studio) |
+| Dex | https://decocms.com/en/dex |
+| Chat | https://decocms.com/en/chat |
 
 ---
 
