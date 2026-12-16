@@ -34,9 +34,9 @@ deco operates and evolves digital experiences on autopilot with three software p
 
 The open-source control plane for your agents' context.
 
-Studio is an extensible platform for connecting context, organizing work, and running agents. Connect tools and data, turn requests into tasks, and give agents a workspace to carry work through to a reviewable result.
+Studio is the open-source context layer for AI agents. Create and manage connections and MCPs, then give your agents access wherever they run.
 
-Connections make external systems available through MCP. Tasks let teams describe outcomes, track progress, and steer execution; MCP Apps provide interfaces when a conversation alone is not enough.
+Connections make external systems available through MCP. Studio provides governed access to tools and data, with authentication, access control, and observability.
 
 ```bash
 # Run locally
